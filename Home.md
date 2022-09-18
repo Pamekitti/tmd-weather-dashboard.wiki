@@ -5,7 +5,6 @@ Weather Dash is a data visualization web app powered by Plotly DASH. The web app
 
 # Repo Structure
 ```bash
-.
 ├── Dockerfile # Dockerfile
 ├── README.md
 ├── app.py # initilize DASH
