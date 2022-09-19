@@ -54,4 +54,7 @@ We use the DASH framework to simplify web development allowing us to quickly bui
 
 There are three main pillars in developing Dash.
 ## A. Web Components (Layout)
-One can either use HTML or Dash Bootstrap Components to construct the app layout. Dash allows HTML to be written in python. In this project, most of the components are 
+One can either use HTML or Dash Bootstrap Components to construct the app layout. Dash allows HTML to be written in python. In this project, HTML components are decorated with `style.css`, while dbc uses a built-in theme. Furthermore, the Dash Core Component possesses components, like dropdowns, checklists, and sliders which add interactiveness to the app. We will get back to dcc later in the Dash callback part. To sum up, our app contains 3 layouts including `map.py`, `overview.py`, and `explorer.py`. These pages are connected with a page callback function in `index.py` creating a sidebar for users to navigate between pages using callbacks.
+
+## B. Graphs and Infographics
+Now, with the page structure created. We must add content where we add a LOT of graphs listed in `explorer_graphs.py` and `visuals.py`. 
