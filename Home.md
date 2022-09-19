@@ -75,4 +75,4 @@ After everything is all set, you are ready to review + create the instance.
 
 ![image](https://user-images.githubusercontent.com/93110244/190958713-ba3856ed-bc54-4678-88ec-203c0883d380.png)
 
-When the container instance is started and running. FQDN is the address of the leads to the app website. You must add an additional port number if you are not using port 80, ex. `:8080`. I use port 80 which is a default port, so I do have to add `:80` after the FQDN. You have made it to the end! If you have more questions, please feel free to ask! or email me at 'pamekitti.p@gmail.com'
+When the container instance is started and running. FQDN is the address of the leads to the app website. You must add an additional port number if you are not using port 80, ex. `:8080`. I use port 80 which is a default port, so I do have to add `:80` after the FQDN. You have made it to the end! If you have more questions, please feel free to ask.
